@@ -29,7 +29,7 @@ if (!existsSync("node_modules/next/dist/bin/next"))
   );
 const api = spawn(
   python,
-  ["api.py", "runserver", "127.0.0.1:8000", "--noreload"],
+  ["backend.py", "runserver", "127.0.0.1:8000", "--noreload"],
   { stdio: "inherit" },
 );
 const ui = spawn(

@@ -1,0 +1,8 @@
+{
+  "framework": "nextjs",
+  "functions": {
+    "api/usage.py": {
+      "includeFiles": "{backend.py,service-usage.json}"
+    }
+  }
+}

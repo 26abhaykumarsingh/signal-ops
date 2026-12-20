@@ -13,7 +13,7 @@ from django.views.decorators.http import require_GET
 settings.configure(
     SECRET_KEY=secrets.token_urlsafe(48),
     ROOT_URLCONF=__name__,
-    ALLOWED_HOSTS=["localhost", "127.0.0.1"],
+    ALLOWED_HOSTS=["localhost", "127.0.0.1", ".vercel.app"],
 )
 django.setup()
 
@@ -47,7 +47,11 @@ data = clean(json.loads(Path(__file__).with_name("service-usage.json").read_text
 
 @require_GET
 def usage(request):
-    return JsonResponse(data)
+    response = JsonResponse(data)
+    response["Access-Control-Allow-Origin"] = "https://26abhaykumarsingh.github.io"
+    response["Cache-Control"] = "no-store"
+    response["X-Usage-Backend"] = "Django"
+    return response
 
 
 urlpatterns = [path("api/usage", usage)]

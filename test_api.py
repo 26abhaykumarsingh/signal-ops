@@ -1,6 +1,6 @@
 import unittest
 from django.test import Client
-from api import clean, data
+from backend import clean, data
 
 
 class UsageTests(unittest.TestCase):
