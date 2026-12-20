@@ -1,0 +1,9 @@
+node_modules/
+.next/
+.venv/
+__pycache__/
+.env*
+*.log
+*.sqlite3
+AGENTS.md
+signal-ops.zip

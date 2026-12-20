@@ -1,0 +1,14 @@
+{
+  "name": "signal-ops",
+  "private": true,
+  "scripts": {
+    "start": "node start.mjs",
+    "build": "next build --webpack"
+  },
+  "dependencies": {
+    "next": "16",
+    "react": "19",
+    "react-dom": "19",
+    "lucide-react": "latest"
+  }
+}
