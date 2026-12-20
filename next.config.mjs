@@ -1,7 +1,7 @@
 export default process.env.PAGES_DEMO ? {
   output: "export",
   basePath: "/signal-ops",
-  env: { NEXT_PUBLIC_USAGE_URL: "/signal-ops/usage.json" },
+  env: { NEXT_PUBLIC_USAGE_URL: "https://signal-ops-taupe.vercel.app/api/usage" },
 } : {
   devIndicators: false,
   async rewrites() {

@@ -1,8 +1,8 @@
 # Signal · Service overview
 
-[Open the live dashboard](https://26abhaykumarsingh.github.io/signal-ops/)
+[Live dashboard](https://signal-ops-taupe.vercel.app/) · [Django API](https://signal-ops-taupe.vercel.app/api/usage) · [GitHub Pages](https://26abhaykumarsingh.github.io/signal-ops/)
 
-GitHub Pages hosts a static Next.js export with a snapshot of the Django response. Filters and comparisons run in the browser. Run locally for the live Django endpoint.
+Vercel hosts Next.js and a Django WSGI function at `/api/usage`. The GitHub Pages export also fetches that API on page load. Both dashboards use the supplied October dataset. Filters and comparisons run in the browser.
 
 Start with **search**. Its error rate rose from 0.84% on October 17–23 to 2.70% on October 24–30. Select **Inspect service** and switch the chart between errors and requests to check whether failures rose alongside traffic.
 
@@ -18,7 +18,7 @@ Open [Signal](http://127.0.0.1:3000). The launcher creates a virtual environment
 
 ## How it works
 
-Django reads the [supplied snapshot](https://hiring.id8devhub.com/datasets/service-usage.json) at startup. Next.js proxies [GET /api/usage](http://127.0.0.1:3000/api/usage). The response contains cleaned rows and notes. With only 239 rows, filtering in React keeps interactions instant and avoids a database.
+Django reads the [supplied snapshot](https://hiring.id8devhub.com/datasets/service-usage.json) at startup. Locally, Next.js proxies [GET /api/usage](http://127.0.0.1:3000/api/usage). The response contains cleaned rows and notes. With only 239 rows, filtering in React keeps interactions instant and avoids a database.
 
 Service and inclusive date filters apply across the dashboard. Text search narrows the table only. Error rate divides total failures by total requests. The insight compares the last seven days with the preceding seven, shortening both windows equally for selections under 14 days. Changes use unrounded rates and are shown in percentage points. The table highlights 1% as a visual guide, not a contractual target.
 
