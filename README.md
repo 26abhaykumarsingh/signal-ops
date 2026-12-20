@@ -1,5 +1,9 @@
 # Signal · Service overview
 
+[Open the live dashboard](https://26abhaykumarsingh.github.io/signal-ops/)
+
+GitHub Pages hosts a static Next.js export with a snapshot of the Django response. Filters and comparisons run in the browser. Run locally for the live Django endpoint.
+
 Start with **search**. Its error rate rose from 0.84% on October 17–23 to 2.70% on October 24–30. Select **Inspect service** and switch the chart between errors and requests to check whether failures rose alongside traffic.
 
 ## Run locally

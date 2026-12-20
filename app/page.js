@@ -126,7 +126,7 @@ export default function Home() {
     [index, metric] = useState(0),
     [notes, toggle] = useState(false);
   useEffect(() => {
-    fetch("/api/usage")
+    fetch(process.env.NEXT_PUBLIC_USAGE_URL || "/api/usage")
       .then((r) => {
         if (!r.ok) throw Error();
         return r.json();
